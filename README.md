@@ -31,7 +31,7 @@ I was the sole developer of this web and Android food delivery platform for Pent
 
 The app handles payouts directly. Vendors and drivers together receive 90% of total revenue.
 
-[![Download PU Food Express for Android](https://img.shields.io/badge/Download_PU_Food_Express-Android-09643D?style=for-the-badge&logo=android&logoColor=white)](https://puexpress.shammahexperience.com/download/) · [Open the web app](https://puexpress.shammahexperience.com/)
+[![Download PU Food Express for Android](https://img.shields.io/badge/Download_PU_Food_Express-Android-09643D?style=for-the-badge&logo=android&logoColor=white)](https://puexpress.shammahexperience.com/download/)
 
 ## Web applications and websites
 
