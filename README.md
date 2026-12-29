@@ -1,4 +1,4 @@
-# Hi, I'm Paul Boison 👋
+# Hi, I'm Paul Boison
 
 **Full-Stack Developer · Android Developer · Founder of BoisonTech Digital Solutions**
 
